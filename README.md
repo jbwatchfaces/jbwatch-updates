@@ -1,16 +1,30 @@
 # JBWATCH Launcher · actualizaciones
 
-El launcher (Ajustes › Buscar actualización) lee `version.json` de este repositorio:
+Este repositorio tiene que ser **público**: los relojes descargan de aquí sin contraseña.
+El launcher (Ajustes › Buscar actualización) lee `version.json`:
 
-- `versionCode`: número de la versión (tiene que subir en cada versión nueva).
-- `versionName`: nombre que se muestra (1.51, 1.52…).
-- `url`: enlace raw del APK subido a este repositorio.
-- `notes`: novedades que ve quien actualiza.
+```json
+{
+  "versionCode": 63,
+  "versionName": "1.51",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.51.apk",
+  "notes": "Novedades…"
+}
+```
 
-## Publicar una versión nueva
-1. *Add file › Upload files* › arrastra `JBWATCH_Launcher_1.52.apk` › *Commit changes*. (Puedes borrar el APK viejo.)
-2. Edita `version.json` (lápiz ✏️): sube `versionCode`, cambia `versionName`, en la `url` pon el nombre del APK nuevo y cambia las `notes` › *Commit changes*.
-   La url queda así: `https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.52.apk`
-3. En el reloj: Ajustes › Buscar actualización.
+- `versionCode`: número interno. **Solo se sube cuando el APK nuevo ya está subido**, y tiene que ser el mismo que trae ese APK (te lo dice Claude al compilarlo: 1.51 = 63, 1.52 = 64…).
+- `versionName`: lo que ve el usuario.
+- `url`: enlace del APK de este repositorio (cambia solo el nombre del archivo).
+- `notes`: novedades.
 
-El APK tiene que estar firmado con la firma JBWATCH; si no, Android no deja actualizar.
+## Publicar una versión nueva (p. ej. 1.52)
+1. **Add file › Upload files** › arrastra `JBWATCH_Launcher_1.52.apk` › **Commit changes**.
+2. Abre `version.json` › lápiz ✏️ › pon `64`, `"1.52"`, en la `url` el nombre `JBWATCH_Launcher_1.52.apk` y las `notes` › **Commit changes**.
+3. Cuando ya hayan actualizado los relojes, puedes borrar el APK viejo (ábrelo › ⋯ › Delete file).
+4. En el reloj: **Ajustes › Buscar actualización › Descargar e instalar**.
+   La primera vez Android pide permitir «Instalar apps desconocidas» para JBWATCH.
+
+Notas
+- El APK tiene que estar firmado con la firma JBWATCH; si no, Android no deja actualizar. Ajustes y esferas se mantienen.
+- Cada archivo como máximo 100 MB (el launcher ocupa ~11 MB).
+- Nunca subas aquí la firma privada ni el código: eso va en el repositorio privado.

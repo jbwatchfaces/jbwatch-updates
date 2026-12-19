@@ -6,13 +6,13 @@ El launcher (Ajustes › Buscar actualización) lee `version.json`:
 ```json
 {
   "versionCode": 63,
-  "versionName": "1.51",
-  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.51.apk",
+  "versionName": "1.52",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.52.apk",
   "notes": "Novedades…"
 }
 ```
 
-- `versionCode`: número interno. **Solo se sube cuando el APK nuevo ya está subido**, y tiene que ser el mismo que trae ese APK (te lo dice Claude al compilarlo: 1.51 = 63, 1.52 = 64…).
+- `versionCode`: número interno. **Solo se sube cuando el APK nuevo ya está subido**, y tiene que ser el mismo que trae ese APK (te lo dice Claude al compilarlo: 1.52 = 63, 1.52 = 64…).
 - `versionName`: lo que ve el usuario.
 - `url`: enlace del APK de este repositorio (cambia solo el nombre del archivo).
 - `notes`: novedades.

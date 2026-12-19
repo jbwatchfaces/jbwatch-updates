@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "1.52",
-  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.52.apk",
-  "notes": "Esferas APK/WFF: dígitos, agujas, fuentes y vectores corregidos; sonidos de toque aunque el volumen multimedia esté a 0; nuevo Acerca de."
+  "versionCode": 65,
+  "versionName": "1.53",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_Launcher_1.53.apk",
+  "notes": "APK de Facer: colores del tema, máscaras y fuentes de imágenes; AUTO llena la pantalla a lo ancho y alto; clic que siempre suena; vista previa de JB Foto; Acerca de actualizado."
 }

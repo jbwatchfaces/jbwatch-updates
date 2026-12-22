@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "2.1",
-  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.1.apk",
-  "notes": "JBWATCH 2.1: las esferas se ven bien en relojes que cambian las fuentes del sistema y con «Texto de alto contraste» activado (letras e iconos ya no salen montados); corregidos los dígitos de SOL CLIMA."
+  "versionCode": 76,
+  "versionName": "2.2",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.2.apk",
+  "notes": "JBWATCH 2.2: ahora funcionan las esferas con juegos (animación, botones invisibles, arrastrar con el dedo y récord guardado)."
 }

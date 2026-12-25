@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "2.2",
-  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.2.apk",
-  "notes": "JBWATCH 2.2: ahora funcionan las esferas con juegos (animación, botones invisibles, arrastrar con el dedo y récord guardado)."
+  "versionCode": 77,
+  "versionName": "2.3",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.3.apk",
+  "notes": "JBWATCH 2.3: ubicación del clima más sencilla (Buscar o Escribir mi ciudad) y el GPS solo cuando lo pides, para gastar menos batería. Previsión de hasta 16 días con Open-Meteo, botón de sonido en esferas con vídeo, efecto 3D más fluido y aviso si el reloj apaga la accesibilidad."
 }

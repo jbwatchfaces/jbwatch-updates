@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "2.4",
-  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.4.apk",
-  "notes": "JBWATCH 2.4: fecha y clima en el idioma del reloj en las esferas hechas con los datos del editor (las que tienen fórmulas o scripts propios no cambian), clima en 15 idiomas y el mapa de día y noche de WatchMaker Studio se ve como en el editor."
+  "versionCode": 96,
+  "versionName": "2.5",
+  "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.5.apk",
+  "notes": "JBWATCH 2.5: alarmas, cronómetro y cuenta atrás; salidas con ruta, altitud y escaleras; salud y sueño mejorados; botones y ajustes rápidos a tu gusto; música y fotos de contactos; buscar el teléfono; avisos de tiempo extremo (algunos países); guía de inicio; y enlace con JB Link, la app para el teléfono."
 }

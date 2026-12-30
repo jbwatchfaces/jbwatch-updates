@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
+  "versionCode": 9,
   "versionName": "1.0",
   "url": "https://github.com/jbwatchfaces/jbwatch-updates/releases/download/jblink-1.0/JB_Link_1.0.apk",
-  "notes": "Alarmas en el reloj, en el teléfono o en los dos; el idioma elegido en el reloj; guía ampliada.",
-  "notes_en": "Alarms on the watch, the phone or both; follows the language chosen on the watch; a longer guide."
+  "notes": "Dictado en 11 idiomas: español, inglés, francés, alemán, italiano, portugués, neerlandés, polaco, chino, japonés y coreano. Elige el idioma en Más › Voz para responder. Estamos añadiendo más idiomas a los menús: italiano, portugués de Brasil, polaco y alemán.",
+  "notes_en": "Dictation in 11 languages: Spanish, English, French, German, Italian, Portuguese, Dutch, Polish, Chinese, Japanese and Korean. Choose the language in More › Voice replies. We are adding more menu languages: Italian, Brazilian Portuguese, Polish and German."
 }

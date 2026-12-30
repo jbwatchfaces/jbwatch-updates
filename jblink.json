@@ -1,7 +1,11 @@
 {
-  "versionCode": 9,
+  "versionCode": 12,
   "versionName": "1.0",
   "url": "https://github.com/jbwatchfaces/jbwatch-updates/releases/download/jblink-1.0/JB_Link_1.0.apk",
-  "notes": "Dictado en 11 idiomas: español, inglés, francés, alemán, italiano, portugués, neerlandés, polaco, chino, japonés y coreano. Elige el idioma en Más › Voz para responder. Estamos añadiendo más idiomas a los menús: italiano, portugués de Brasil, polaco y alemán.",
-  "notes_en": "Dictation in 11 languages: Spanish, English, French, German, Italian, Portuguese, Dutch, Polish, Chinese, Japanese and Korean. Choose the language in More › Voice replies. We are adding more menu languages: Italian, Brazilian Portuguese, Polish and German."
+  "notes": "Novedades:\n• Brillo del AOD desde el móvil.\n• Menús en italiano, portugués de Brasil, polaco y alemán.\n• Salud y Actividad igual que en el reloj.\n• Descarga JBWATCH para el reloj, con QR.",
+  "notes_en": "What’s new:\n• AOD brightness from your phone.\n• Menus in Italian, Brazilian Portuguese, Polish and German.\n• Health and Activity just like on the watch.\n• Download JBWATCH for the watch, with a QR code.",
+  "notes_it": "Novità:\n• Luminosità AOD dal telefono.\n• Menu in italiano, portoghese brasiliano, polacco e tedesco.\n• Salute e Attività come sull’orologio.\n• Scarica JBWATCH per l’orologio, con QR.",
+  "notes_pt": "Novidades:\n• Brilho do AOD pelo celular.\n• Menus em italiano, português do Brasil, polonês e alemão.\n• Saúde e Atividade igual ao relógio.\n• Baixe o JBWATCH para o relógio, com QR.",
+  "notes_pl": "Nowości:\n• Jasność AOD z telefonu.\n• Menu po włosku, portugalsku (Brazylia), polsku i niemiecku.\n• Zdrowie i Aktywność takie same jak na zegarku.\n• Pobieranie JBWATCH na zegarek, z kodem QR.",
+  "notes_de": "Neu:\n• AOD-Helligkeit vom Handy aus.\n• Menüs auf Italienisch, brasilianischem Portugiesisch, Polnisch und Deutsch.\n• Gesundheit und Aktivität wie auf der Uhr.\n• JBWATCH für die Uhr herunterladen, mit QR-Code."
 }

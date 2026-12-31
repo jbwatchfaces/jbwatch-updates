@@ -1,11 +1,15 @@
 {
-  "versionCode": 107,
+  "versionCode": 108,
   "versionName": "2.5",
   "url": "https://raw.githubusercontent.com/jbwatchfaces/jbwatch-updates/main/JBWATCH_2.5.apk",
-  "notes": "Mejoras de la 2.5:\n• Brillo del AOD: elige cuánto brilla la pantalla siempre encendida.\n• Menús en italiano, portugués de Brasil, polaco y alemán.\n• Cambio de esfera más fluido.\n• Salud y Actividad renovada: medir pulso, oxígeno y presión, e historial por día, semana, mes y año.",
-  "notes_en": "Improvements to 2.5:\n• AOD brightness: choose how bright the always-on screen is.\n• Menus in Italian, Brazilian Portuguese, Polish and German.\n• Smoother watch face changes.\n• Renewed Health and Activity: measure heart rate, oxygen and blood pressure, with history by day, week, month and year.",
-  "notes_it": "Miglioramenti della 2.5:\n• Luminosità AOD: scegli quanto brilla lo schermo sempre acceso.\n• Menu in italiano, portoghese brasiliano, polacco e tedesco.\n• Cambio quadrante più fluido.\n• Salute e Attività rinnovata: misura battito, ossigeno e pressione, con cronologia per giorno, settimana, mese e anno.",
-  "notes_pt": "Melhorias da 2.5:\n• Brilho do AOD: escolha o brilho da tela sempre ligada.\n• Menus em italiano, português do Brasil, polonês e alemão.\n• Troca de mostrador mais fluida.\n• Saúde e Atividade renovada: meça pulso, oxigênio e pressão, com histórico por dia, semana, mês e ano.",
-  "notes_pl": "Ulepszenia wersji 2.5:\n• Jasność AOD: wybierz jasność ekranu zawsze włączonego.\n• Menu po włosku, portugalsku (Brazylia), polsku i niemiecku.\n• Płynniejsza zmiana tarczy.\n• Odnowione Zdrowie i Aktywność: pomiar tętna, tlenu i ciśnienia oraz historia dnia, tygodnia, miesiąca i roku.",
-  "notes_de": "Verbesserungen der 2.5:\n• AOD-Helligkeit: wähle, wie hell das Always-on-Display leuchtet.\n• Menüs auf Italienisch, brasilianischem Portugiesisch, Polnisch und Deutsch.\n• Flüssigerer Wechsel des Zifferblatts.\n• Gesundheit und Aktivität erneuert: Puls, Sauerstoff und Blutdruck messen, mit Verlauf nach Tag, Woche, Monat und Jahr."
+  "notes": "Mejoras de la 2.5:\n• Cuatro idiomas nuevos: francés, neerlandés, noruego y portugués de Portugal. Ya son 10.\n• Textos que se cortaban en Salud, arreglados en relojes pequeños.",
+  "notes_en": "Improvements to 2.5:\n• Four new languages: French, Dutch, Norwegian and European Portuguese. That makes 10.\n• Fixed texts that were cut off in Health on small watches.",
+  "notes_it": "Miglioramenti della 2.5:\n• Quattro nuove lingue: francese, olandese, norvegese e portoghese europeo. Ora sono 10.\n• Corretti i testi tagliati in Salute sugli orologi piccoli.",
+  "notes_pt": "Melhorias da 2.5:\n• Quatro idiomas novos: francês, holandês, norueguês e português de Portugal. Já são 10.\n• Corrigidos textos cortados em Saúde nos relógios pequenos.",
+  "notes_pl": "Ulepszenia wersji 2.5:\n• Cztery nowe języki: francuski, niderlandzki, norweski i portugalski (Portugalia). Razem jest ich już 10.\n• Poprawiono ucięte teksty w Zdrowiu na małych zegarkach.",
+  "notes_de": "Verbesserungen der 2.5:\n• Vier neue Sprachen: Französisch, Niederländisch, Norwegisch und europäisches Portugiesisch. Jetzt sind es 10.\n• Abgeschnittene Texte in Gesundheit auf kleinen Uhren behoben.",
+  "notes_fr": "Améliorations de la 2.5 :\n• Quatre nouvelles langues : français, néerlandais, norvégien et portugais du Portugal. Il y en a maintenant 10.\n• Textes coupés dans Santé corrigés sur les petites montres.",
+  "notes_nl": "Verbeteringen in 2.5:\n• Vier nieuwe talen: Frans, Nederlands, Noors en Europees Portugees. Nu zijn het er 10.\n• Afgekapte teksten in Gezondheid op kleine horloges opgelost.",
+  "notes_nb": "Forbedringer i 2.5:\n• Fire nye språk: fransk, nederlandsk, norsk og europeisk portugisisk. Nå er det 10.\n• Rettet avkuttede tekster i Helse på små klokker.",
+  "notes_pp": "Melhorias da 2.5:\n• Quatro idiomas novos: francês, neerlandês, norueguês e português de Portugal. Já são 10.\n• Corrigidos os textos cortados em Saúde nos relógios pequenos."
 }

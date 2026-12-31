@@ -1,11 +1,15 @@
 {
-  "versionCode": 12,
+  "versionCode": 13,
   "versionName": "1.0",
   "url": "https://github.com/jbwatchfaces/jbwatch-updates/releases/download/jblink-1.0/JB_Link_1.0.apk",
-  "notes": "Novedades:\n• Brillo del AOD desde el móvil.\n• Menús en italiano, portugués de Brasil, polaco y alemán.\n• Salud y Actividad igual que en el reloj.\n• Descarga JBWATCH para el reloj, con QR.",
-  "notes_en": "What’s new:\n• AOD brightness from your phone.\n• Menus in Italian, Brazilian Portuguese, Polish and German.\n• Health and Activity just like on the watch.\n• Download JBWATCH for the watch, with a QR code.",
-  "notes_it": "Novità:\n• Luminosità AOD dal telefono.\n• Menu in italiano, portoghese brasiliano, polacco e tedesco.\n• Salute e Attività come sull’orologio.\n• Scarica JBWATCH per l’orologio, con QR.",
-  "notes_pt": "Novidades:\n• Brilho do AOD pelo celular.\n• Menus em italiano, português do Brasil, polonês e alemão.\n• Saúde e Atividade igual ao relógio.\n• Baixe o JBWATCH para o relógio, com QR.",
-  "notes_pl": "Nowości:\n• Jasność AOD z telefonu.\n• Menu po włosku, portugalsku (Brazylia), polsku i niemiecku.\n• Zdrowie i Aktywność takie same jak na zegarku.\n• Pobieranie JBWATCH na zegarek, z kodem QR.",
-  "notes_de": "Neu:\n• AOD-Helligkeit vom Handy aus.\n• Menüs auf Italienisch, brasilianischem Portugiesisch, Polnisch und Deutsch.\n• Gesundheit und Aktivität wie auf der Uhr.\n• JBWATCH für die Uhr herunterladen, mit QR-Code."
+  "notes": "Novedades:\n• Cuatro idiomas nuevos: francés, neerlandés, noruego y portugués de Portugal. Ya son 10.\n• Las pestañas de Salud ya no se cortan.",
+  "notes_en": "What’s new:\n• Four new languages: French, Dutch, Norwegian and European Portuguese. That makes 10.\n• Health tabs are no longer cut off.",
+  "notes_it": "Novità:\n• Quattro nuove lingue: francese, olandese, norvegese e portoghese europeo. Ora sono 10.\n• Le schede di Salute non vengono più tagliate.",
+  "notes_pt": "Novidades:\n• Quatro idiomas novos: francês, holandês, norueguês e português de Portugal. Já são 10.\n• As abas de Saúde não ficam mais cortadas.",
+  "notes_pl": "Nowości:\n• Cztery nowe języki: francuski, niderlandzki, norweski i portugalski (Portugalia). Razem jest ich już 10.\n• Karty w Zdrowiu nie są już ucinane.",
+  "notes_de": "Neu:\n• Vier neue Sprachen: Französisch, Niederländisch, Norwegisch und europäisches Portugiesisch. Jetzt sind es 10.\n• Die Tabs in Gesundheit werden nicht mehr abgeschnitten.",
+  "notes_fr": "Nouveautés :\n• Quatre nouvelles langues : français, néerlandais, norvégien et portugais du Portugal. Il y en a maintenant 10.\n• Les onglets de Santé ne sont plus coupés.",
+  "notes_nl": "Nieuw:\n• Vier nieuwe talen: Frans, Nederlands, Noors en Europees Portugees. Nu zijn het er 10.\n• De tabbladen in Gezondheid worden niet meer afgekapt.",
+  "notes_nb": "Nyheter:\n• Fire nye språk: fransk, nederlandsk, norsk og europeisk portugisisk. Nå er det 10.\n• Fanene i Helse blir ikke lenger kuttet.",
+  "notes_pp": "Novidades:\n• Quatro idiomas novos: francês, neerlandês, norueguês e português de Portugal. Já são 10.\n• Os separadores de Saúde já não ficam cortados."
 }
